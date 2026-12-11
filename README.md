@@ -27,21 +27,7 @@
 
 Full-stack developer specializing in **AI Automation, AI Agent design/training, and Prompt Engineering**. I build production AI-powered products end-to-end — from ASP.NET Core / Next.js backends to autonomous content pipelines that run unattended and publish straight into revenue products.
 
-- 🤖 **AI Engineer @ NBOX AI** (Feb 2026 – Present) — design AI automation workflows that remove a large share of recurring manual operations work, and train AI agents for image generation & content creation
-- 🎓 Fresh graduate **Software Engineering** student @ **FPT University** (2022 – 2026)
-- 🗣️ **IELTS 7.0** — comfortable working with cross-border clients and teams
-- 🌱 Currently going deeper on RAG/vector search, agent evaluation, and MLOps — see **Currently Learning** below
-
 <br/>
-
-### 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://www.instagram.com/_.xuho._/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/xuan-hoa-b581102b7/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:ngotranxuanhoa09062004@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.hackerrank.com/profile/ngotranxuanhoa01" target="_blank"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
-</p>
 
 <br/>
 
@@ -65,16 +51,6 @@ Full-stack developer specializing in **AI Automation, AI Agent design/training, 
 
 <br/>
 
-### 💼 Work Experience
-
-| Company | Role | Period |
-|---|---|---|
-| **NBOX AI** | AI Engineer | Feb 2026 – Present |
-| **JobLog** | Frontend Developer (Part-time) | Dec 2025 – Mar 2026 |
-| **FPT Software** | Backend Developer (C#, EF Core, WPF/MVVM) | Dec 2024 – Jul 2025 |
-| **Pictographic.io** | Data Labeling Engineer | Apr 2024 – Jun 2024 |
-
-<br/>
 
 ### 🚀 Featured Projects
 
