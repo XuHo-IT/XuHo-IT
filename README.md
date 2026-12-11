@@ -15,21 +15,11 @@
   </a>
 </div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=XuHo-IT&label=Profile%20views&color=6366f1&style=for-the-badge" alt="Profile views" />
-  <a href="https://founder.corelixtech.site/"><img src="https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/xuan-hoa-b581102b7/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
-
 ---
 
 ### 💫 About Me
 
 Full-stack developer specializing in **AI Automation, AI Agent design/training, and Prompt Engineering**. I build production AI-powered products end-to-end — from ASP.NET Core / Next.js backends to autonomous content pipelines that run unattended and publish straight into revenue products.
-
-<br/>
-
-<br/>
 
 ### 🛠️ Tech Stack
 
